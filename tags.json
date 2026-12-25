@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "tubez",
+  "kind": "effect",
+  "style": "filter-eq",
+  "family": "Filter",
+  "tags": ["eq", "analog-modeling", "tube", "saturation", "vintage", "mixing", "mastering"],
+  "clap": ["audio-effect", "equalizer", "mastering", "stereo"],
+  "vst3": "Fx|EQ"
+}

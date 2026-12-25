@@ -1,0 +1,46 @@
+{
+  "name": "Tubez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Tubz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "TUBEZ",
+  "knobs": [
+    {
+      "parameter": 3,
+      "label": "Low Bst"
+    },
+    {
+      "parameter": 4,
+      "label": "Low Cut"
+    },
+    {
+      "parameter": 6,
+      "label": "High Bst"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 2,
+      "label": "Low Freq"
+    },
+    {
+      "parameter": 5,
+      "label": "Hi Freq"
+    },
+    {
+      "parameter": 16,
+      "label": "Drive"
+    }
+  ],
+  "file32": "VST/tubez-arm32.so",
+  "file64": "VST/tubez-arm64.so",
+  "description": "A passive tube equalizer in the shape of a 1950s blue-grey studio rack: broad low and high boosts and cuts worked out from the real network's parts, so boosting and cutting the lows together gives a fat but tight kick. With its mid-range companion, tube drive that stays level, mid or side only, a level match and a screen that draws the true curve. With a BENT page of eight circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
